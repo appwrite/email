@@ -5,6 +5,6 @@
   "description": "Inbound email, send API and maintenance jobs for Appwrite Email",
   "dependencies": {
     "jose": "^5.10.0",
-    "node-appwrite": "^31.1.0"
+    "node-appwrite": "^32.0.0"
   }
 }
